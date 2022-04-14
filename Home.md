@@ -1,3 +1,3 @@
-# ****Design Documents for FBook 
+# Design Documents for FBook 
 * MVP List
 * Database Schema
