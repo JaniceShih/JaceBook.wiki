@@ -13,7 +13,7 @@ FBook is a clone of Facebook. Facebook is an American online social media. Users
 
 *  Logged in users will be prompt with an error message if they input the incorrect info
 
-*  Logged in users should only be able to edit, create or delete their data(profile) when signed in
+*  Logged in users should only be able to create, edit or delete their data(profile) when signed in
 
 
 ### 3.Comments/posting (2 days)
