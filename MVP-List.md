@@ -12,7 +12,7 @@ FBook is a clone of Facebook. Facebook is an American online social media. Users
 *  Logged in users should only be able to create, edit or delete their data(profile) when signed in
 
 
-### 3.Comments/posting (2 days)
+### 3.Posting (2 days)
 
 *  Logged in users will be able to create posts
 *  Logged in users will be able to see posts
