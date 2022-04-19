@@ -35,5 +35,5 @@
 ## friend_requests
 * GET /api/friend_requests - return all friend requests
 * POST /api/friend_requests - send a friend request
-* PATCH /api/friend_requests/:id  - accept a friend request ?? (after accept a friend request to add friends list)
+* PATCH /api/friend_requests/:id  - accept a friend request 
 * DELETE /api/friend_requests/:id - delete a friend request
