@@ -1,5 +1,5 @@
 # HTML
-* GET / StaticPagesController#root
+* GET / - StaticPagesController#root
 
 # API Endpoints
 ## Users
@@ -29,6 +29,7 @@
 * DELETE /api/likes/:id - deletes a like from a post or comment
 
 ## Friends
+* GET /api/friend - return all friend list
 * POST /api/friend - add the user to friends list
 * DELETE /api/friend/:id - deletes a friend from a user's friends list
 
