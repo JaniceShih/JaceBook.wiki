@@ -29,9 +29,9 @@
 * DELETE /api/likes/:id - deletes a like from a post or comment
 
 ## Friends
-* GET /api/friend - return all friend list
-* POST /api/friend - add the user to friends list
-* DELETE /api/friend/:id - deletes a friend from a user's friends list
+* GET /api/friends - return all friend list
+* POST /api/friends - add the user to friends list
+* DELETE /api/friends/:id - deletes a friend from a user's friends list
 
 ## friend_requests
 * GET /api/friend_requests - return all friend requests
