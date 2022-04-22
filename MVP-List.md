@@ -9,7 +9,7 @@ FBook is a clone of Facebook. Facebook is an American online social media. Users
 *  Users should be able to sign in, sign out and sign up
 *  Logged in users will be able to use a demo login to have full access to the site's features
 *  Logged in users will be prompt with an error message if they input the incorrect info
-*  Logged in users should only be able to create, edit or delete their data(profile) when signed in
+*  Logged in users should only be able to create, edit or delete their profile when signed in
 
 
 ### 3.Posting (2 days)
