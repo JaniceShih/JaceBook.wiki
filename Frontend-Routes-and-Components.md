@@ -1,27 +1,27 @@
 
 ## If not logged in:
-  * / (exact)
-    * SplashContent
-    * LoginForm
+  * `/` (exact)
+    * `SplashContent`
+    * `LoginForm`
 
 ## If logged in:
-  * / (exact)
-    * NavBar
-    * Main Components
+  * `/` (exact)
+    * `NavBar`
+    * `Main Components`
 
-  * /userid/about
-    * Profile Photo
-    * Profile
+  * `/userid/about`
+    * `Profile Photo`
+    * `Profile`
 
-  * /userid/photo  
-    * PhotoIndex
-    * PhotoIndexItem
+  * `/userid/photo`  
+    * `PhotoIndex`
+    * `PhotoIndexItem`
 
-  * /userid/friends
-    * friendsIndex
-    * friendsIndexItem
+  * `/userid/friends`
+    * `friendsIndex`
+    * `friendsIndexItem`
 
-  * /friends/requests
+  * `/friends/requests`
 
 ## Modals
   * Create Post
