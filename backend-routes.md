@@ -19,7 +19,7 @@
 * `DELETE /api/posts/:id` - deletes a post
 
 ### `comments`
-* `POST /api/posts/:post_id/comments` - creates a comment on a post
+* `POST /api/posts/:postId/comments` - creates a comment on a post
 * `PATCH /api/comments/:id` - edits a comment
 * `DELETE /api/comments/:id` - deletes a comment
 
