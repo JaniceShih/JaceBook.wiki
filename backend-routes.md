@@ -28,7 +28,7 @@
 * `POST /api/comments/:commentId/like` - likes a comment
 * `DELETE /api/likes/:id` - deletes a like from a post or comment
 
-### `rriends`
+### `friends`
 * `GET /api/friends` - return all friend list
 * `POST /api/friends` - add the user to friends list
 * `DELETE /api/friends/:id` - deletes a friend from a user's friends list
