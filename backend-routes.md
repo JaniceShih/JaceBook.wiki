@@ -24,8 +24,7 @@
 * `DELETE /api/comments/:id` - deletes a comment
 
 ### `likes`
-* `POST /api/like/:postId` - likes a post
-* `POST /api/like/:commentId` - likes a comment
+* `POST /api/likes/:postId/:commentId` - likes a post or comment
 * `DELETE /api/likes/:id` - deletes a like from a post or comment
 
 ### `friends`
