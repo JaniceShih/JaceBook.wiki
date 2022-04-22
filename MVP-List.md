@@ -3,7 +3,7 @@ FBook is a clone of Facebook. Facebook is an American online social media. Users
 
 ### 1.Hosting on Heroku (0.5 day)
 
-### 2.Auth/creating new account and login and Demo login (2 days)
+### 2.Auth/creating new account and login and Demo login and User Profile (2 days)
 
 *  Landing page will difference between logged in and logged out users
 *  Users should be able to sign in, sign out and sign up
