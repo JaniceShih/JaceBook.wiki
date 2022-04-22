@@ -13,9 +13,9 @@ FBook is a clone of Facebook. Facebook is an American online social media. Users
 
 ### 3.User Profile(2 days)
 
-*  Logged in users will be able to see their profile(about/post)
-*  Logged in users will be able to update their profile(about/post)
-*  Logged in users will be able to delete their posts
+*  Logged in users will be able to see their own profile
+*  Logged in users will be able to update their own profile
+
 
 ### 4.News Feed(2 days)
 
