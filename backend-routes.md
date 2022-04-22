@@ -25,7 +25,9 @@
 
 ### `likes`
 * `POST /api/posts/:postId/like` - likes a post
+=> `POST /api/like/:postId` - likes a post
 * `POST /api/comments/:commentId/like` - likes a comment
+=> `POST /api/like/:commentId` - likes a comment
 * `DELETE /api/likes/:id` - deletes a like from a post or comment
 
 ### `friends`
