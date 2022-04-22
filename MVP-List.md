@@ -11,8 +11,12 @@ FBook is a clone of Facebook. Facebook is an American online social media. Users
 *  Logged in users will be prompt with an error message if they input the incorrect info
 *  Logged in users should only be able to create, edit or delete their profile when signed in
 
+### 3.News Feed(2 days)
 
-### 3.Posting (2 days)
+*  The news feed page will have their own posts.
+*  The news feed will also have posts and the users' friends liked or commented
+
+### 4.Posting (2 days)
 
 *  Logged in users will be able to create posts
 *  Logged in users will be able to see posts
@@ -20,23 +24,18 @@ FBook is a clone of Facebook. Facebook is an American online social media. Users
 *  Logged in users will be able to delete posts
 
 
-### 4.Comments and Likes (2 days)
+### 5.Comments and Likes (2 days)
 
 *  Logged in users will be able to comments their own comment and other friend's comment
 *  Logged in users will be able to like their own post/comment and other friend's post/comment
 
 
-### 5.Friends (2 days)
+### 6.Friends (2 days)
 
 *  Logged in users will be able to send friend requests
 *  Logged in users will be able to accept friend requests
 *  Logged in users will be able to see their friend profile
 *  Logged in users will be able to delete friends from their friend list
-
-
-### 6.News Feed(2 days)
-*  The news feed page will have their own posts.
-*  The news feed will also have posts and the users' friends liked or commented
 
 
 ### 7.Production README (0.5 day)
