@@ -56,17 +56,14 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `like_type`   | string    |                                |
-| `posts_id`    | integer   | not null, foreign key, indexed |
-| `comments_id` | integer   | not null, foreign key, indexed |
+| `like_type`   | string    |                                |
+| `like_id`     | integer   | not null, foreign key, indexed |
 | `user_id`     | integer   | not null, foreign key, indexed |
 | `create_at`   | datetime  | not null                       |
 | `update_at`   | datetime  | not null                       |
 
-* index on `post_id`
-* index on `commit_id`
-* index on `user_id`
-* `posts_id` is foreign key for the `posts` table   
-* `comments_id` is foreign key for the `comments` table   
+* index on `like_id`
+* `like_id` is foreign key for the `posts` and `comments` table   
 * `user_id` is foreign key for the `users` table
 
 
