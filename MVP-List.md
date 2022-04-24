@@ -10,17 +10,16 @@ FBook is a clone of Facebook. Facebook is an American online social media. Users
 *  Logged in users will be able to use a demo login to have full access to the site's features
 *  Logged in users will be prompt with an error message if they input the incorrect info
 
+### 3.News Feed(2 days)
 
-### 3.User Profile(2 days)
+*  The news feed page will have their own posts.
+*  The news feed will also have posts and the users' friends liked or commented
+
+### 4.User Profile(2 days)
 
 *  Logged in users will be able to see their own profile
 *  Logged in users will be able to update their own profile
 
-
-### 4.News Feed(2 days)
-
-*  The news feed page will have their own posts.
-*  The news feed will also have posts and the users' friends liked or commented
 
 ### 5.Posting (2 days)
 
