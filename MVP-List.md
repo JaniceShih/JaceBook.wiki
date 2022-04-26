@@ -38,6 +38,7 @@ FBook is a clone of Facebook. Facebook is an American online social media. Users
 
 
 ### Bonus
+* Story
 
 * Friends
   *  Logged in users will be able to send friend requests
@@ -46,5 +47,6 @@ FBook is a clone of Facebook. Facebook is an American online social media. Users
   *  Logged in users will be able to delete friends from their friend list
 
 *  Search
+
 *  Messenger
 
