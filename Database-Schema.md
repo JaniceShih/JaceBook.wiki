@@ -26,7 +26,6 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `body`        | text      | not null                       |
-| `image_id`    | integer   | not null                       |
 | `user_id`     | integer   | not null, foreign key, indexed |
 | `create_at`   | datetime  | not null                       |
 | `update_at`   | datetime  | not null                       |
