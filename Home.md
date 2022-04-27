@@ -1,4 +1,4 @@
-Welcome to the FBook wiki!
+Welcome to the JaceBook wiki!
 
 # Design Documents for FBook 
 
