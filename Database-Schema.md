@@ -56,7 +56,6 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `like_type`   | string    |                                |
-| `like_type`   | string    |                                |
 | `like_id`     | integer   | not null, foreign key, indexed |
 | `user_id`     | integer   | not null, foreign key, indexed |
 | `create_at`   | datetime  | not null                       |
