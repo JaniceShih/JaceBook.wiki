@@ -1,5 +1,5 @@
 # MVP List
-FBook is a clone of Facebook. Facebook is an American online social media. Users will be able to post, share photos, like and comment on other users posts, friend other users and message other users.
+JaceBook is a clone of Facebook. Facebook is an American online social media. Users will be able to post, share photos, like and comment on other users posts, friend other users and message other users.
 
 ### 1.Hosting on Heroku (0.5 day)
 
